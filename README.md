@@ -6,7 +6,7 @@ Aplikasi web PHP Native + OOP + PDO + MySQL dengan pola MVC sederhana.
 1. Install dan jalankan Apache serta MySQL melalui XAMPP.
 2. Salin folder `projek-mata-kuliah` ke `C:/xampp/htdocs/`.
 3. Buka `http://localhost/phpmyadmin`.
-4. Import file `database.sql` (file ini membuat database `db_akademik` dan tabelnya).
+4. Import file `database.sql` (file ini membuat database `db_akademik` dan struktur tabel tanpa menambahkan data contoh).
 5. Pastikan pengaturan di `config/Database.php` sesuai konfigurasi MySQL lokal. Default XAMPP: user `root`, password kosong.
 6. Buka `http://localhost/projek-mata-kuliah/`.
 
@@ -26,7 +26,7 @@ Aplikasi web PHP Native + OOP + PDO + MySQL dengan pola MVC sederhana.
 - `views/`: dashboard, tambah, edit, detail, halaman kesalahan, dan partial tampilan.
 - `index.php`: front controller/router.
 - `assets/style.css` dan `assets/app.js`: tampilan responsif dan interaksi formulir.
-- `database.sql`: database dan data contoh.
+- `database.sql`: database dan struktur tabel.
 
 ## Menggunakan fitur
 - Gunakan kolom pencarian dan filter di dashboard, lalu pilih **Filter**. **Reset** menghapus semua filter.

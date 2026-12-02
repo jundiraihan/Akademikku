@@ -18,7 +18,7 @@ pageHeader("Edit Mata Kuliah");
             <input type="hidden" name="id" value="<?= e($mk["IdMataKuliah"]) ?>">
             <?php formFields($mk); ?>
             <p class="required-hint"><span class="required-mark">*</span> Wajib diisi</p>
-            <div class="form-actions"><a class="button secondary leave-form" href="index.php">Batal</a>
+            <div class="form-actions"><a class="button secondary" href="index.php">Batal</a>
                 <button class="button primary" type="submit"><?= icon("check") ?> Simpan Perubahan</button></div>
         </form>
     </section>

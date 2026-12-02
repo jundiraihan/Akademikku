@@ -12,13 +12,6 @@ class MataKuliah {
         $this->db = $pdo;
     }
 
-    public function getAll() {
-        $stmt = $this->db->query(
-            "SELECT * FROM mata_kuliah ORDER BY IdMataKuliah DESC"
-        );
-        return $stmt->fetchAll();
-    }
-
     public function getPrograms() {
         $stmt = $this->db->query(
             "SELECT DISTINCT ProgramStudi FROM mata_kuliah ORDER BY ProgramStudi"

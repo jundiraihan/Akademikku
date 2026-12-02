@@ -17,7 +17,7 @@ pageHeader("Tambah Mata Kuliah");
             <?= csrfField() ?>
             <?php formFields($mk); ?>
             <p class="required-hint"><span class="required-mark">*</span> Wajib diisi</p>
-            <div class="form-actions"><a class="button secondary leave-form" href="index.php">Batal</a>
+            <div class="form-actions"><a class="button secondary" href="index.php">Batal</a>
                 <button class="button primary" type="submit"><?= icon("check") ?> Simpan Data</button></div>
         </form>
     </section>
